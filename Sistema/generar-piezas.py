@@ -296,7 +296,8 @@ PLANTILLAS = {
 def revisar(pz):
     """Reglas fijas de MÜZA antes de programar."""
     errores = []
-    texto = " ".join(str(pz.get(k, "")) for k in ("caption", "hashtags", "titulo", "subtitulo")) + " " + " ".join(pz.get("texto", []))
+    partes = [pz] + list(pz.get("laminas", []))
+    texto = " ".join(" ".join(str(x.get(k, "")) for k in ("caption", "hashtags", "titulo", "subtitulo", "etiqueta")) + " " + " ".join(x.get("texto", [])) for x in partes)
     for p in PALABRAS_PROHIBIDAS:
         if p in texto.lower():
             errores.append(f"usa '{p.strip()}' (MÜZA dice 'accesorios')")
@@ -304,9 +305,18 @@ def revisar(pz):
         errores.append("usa el carácter —")
     if re.search(r"\bMUZA\b|\bMusa\b|\bMUSA\b", texto):
         errores.append("el nombre se escribe MÜZA")
-    if pz["tipo"] == "imagen" and not pz.get("caption"):
+    if pz["tipo"] in ("imagen", "carrusel") and not pz.get("caption"):
         errores.append("falta el caption")
-    if pz["tipo"] == "imagen":
+    if pz["tipo"] == "carrusel":
+        n = len(pz.get("laminas", []))
+        if not 2 <= n <= 10:
+            errores.append(f"el carrusel tiene {n} láminas (van de 2 a 10)")
+        for i, l in enumerate(pz.get("laminas", []), 1):
+            if l.get("plantilla") not in ("producto", "coleccion", "precio", "info"):
+                errores.append(f"la lámina {i} usa una plantilla que no es de feed")
+    elif pz.get("plantilla") not in PLANTILLAS:
+        errores.append("plantilla desconocida")
+    if pz["tipo"] in ("imagen", "carrusel"):
         n = len(re.findall(r"#\w+", pz.get("hashtags", "")))
         if not 5 <= n <= 12:
             errores.append(f"tiene {n} hashtags (van de 5 a 12)")
@@ -329,11 +339,17 @@ def main():
     destino.mkdir(parents=True, exist_ok=True)
 
     # Variación de marca: se alterna beige (claro) y negro (oscuro), feed e historias por separado.
-    cuenta = {"imagen": 0, "historia": 0, "carrusel": 0}
+    # El feed (imágenes y carruseles) lleva una cuenta y las historias otra.
+    cuenta = {"feed": 0, "historia": 0}
     for pz in sorted(semana["piezas"], key=lambda x: x["cuando"]):
+        grupo = "historia" if pz["tipo"] == "historia" else "feed"
         if "tono" not in pz:
-            pz["tono"] = "claro" if cuenta[pz["tipo"]] % 2 == 0 else "oscuro"
-        cuenta[pz["tipo"]] += 1
+            pz["tono"] = "claro" if cuenta[grupo] % 2 == 0 else "oscuro"
+        cuenta[grupo] += 1
+        if pz["tipo"] == "carrusel":
+            otro = "oscuro" if pz["tono"] == "claro" else "claro"
+            for i, l in enumerate(pz.get("laminas", [])):
+                l.setdefault("tono", pz["tono"] if i % 2 == 0 else otro)
 
     problemas = {}
     for pz in semana["piezas"]:
@@ -350,10 +366,18 @@ def main():
     from zoneinfo import ZoneInfo
     ahora = datetime.datetime.now(ZoneInfo("America/Bogota")).replace(tzinfo=None)
     for pz in semana["piezas"]:
-        im = PLANTILLAS[pz["plantilla"]](pz, cat)
-        archivo = destino / f"{pz['id']}.jpg"
-        im.save(archivo, quality=92)
-        print(f"✓ {archivo.relative_to(RAIZ)}")
+        if pz["tipo"] == "carrusel":
+            archivos = []
+            for i, l in enumerate(pz["laminas"], 1):
+                a = destino / f"{pz['id']} {i}.jpg"
+                PLANTILLAS[l["plantilla"]](l, cat).save(a, quality=92)
+                archivos.append(a)
+                print(f"✓ {a.relative_to(RAIZ)}")
+        else:
+            archivo = destino / f"{pz['id']}.jpg"
+            PLANTILLAS[pz["plantilla"]](pz, cat).save(archivo, quality=92)
+            archivos = [archivo]
+            print(f"✓ {archivo.relative_to(RAIZ)}")
         if "--solo-dibujar" in sys.argv:
             continue
         if datetime.datetime.strptime(pz["cuando"], "%Y-%m-%d %H:%M") <= ahora:
@@ -361,7 +385,7 @@ def main():
             continue
         item = {
             "id": pz["id"], "cuando": pz["cuando"], "tipo": pz["tipo"],
-            "archivos": [str(archivo.relative_to(RAIZ))],
+            "archivos": [str(a.relative_to(RAIZ)) for a in archivos],
             "caption": (pz.get("caption", "").rstrip() + ("\n\n" + pz["hashtags"] if pz.get("hashtags") else "")).strip(),
             "pilar": pz.get("pilar", ""), "intencion": pz.get("intencion", ""),
             "publicado": False,
