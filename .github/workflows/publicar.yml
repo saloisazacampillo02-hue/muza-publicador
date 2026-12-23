@@ -1,0 +1,73 @@
+name: Publicar MÜZA
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    paths:
+      - 'Semanas/**'
+      - 'Sistema/catalogo.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/Bogota
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Preparar
+        run: |
+          git config user.name "muza-publicador"
+          git config user.email "bot@muza.local"
+          pip install --quiet pillow
+          mkdir -p Sistema/fuentes
+          [ -f "Sistema/fuentes/Jost.ttf" ] || curl -sSfL -o "Sistema/fuentes/Jost.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf"
+          [ -f "Sistema/fuentes/Cormorant Garamond.ttf" ] || curl -sSfL -o "Sistema/fuentes/Cormorant Garamond.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf"
+
+      - name: Dibujar y programar las semanas nuevas
+        run: |
+          python Sistema/preparar.py
+          git add -A Banco Piezas Sistema/fuentes Automatizacion/schedule.json
+          git commit -m "auto: piezas nuevas programadas" || echo "sin piezas nuevas"
+          git -c rebase.autoStash=true pull --rebase origin main || true
+          git push
+
+      - name: Publicar lo que ya llegó a su hora
+        run: python Automatizacion/publicar.py
+
+      - name: Guardar el estado
+        if: always()
+        run: |
+          git add Automatizacion/schedule.json Automatizacion/publicaciones.log
+          git commit -m "auto: estado de publicaciones" || { echo "sin cambios"; exit 0; }
+          git -c rebase.autoStash=true pull --rebase origin main || true
+          git push || { git -c rebase.autoStash=true pull --rebase origin main; git push; }
+
+      - name: Avisar si algo no se publicó
+        if: always()
+        run: |
+          if [ -s Automatizacion/errores_corrida.txt ]; then
+            echo "::error::Hubo piezas de MÜZA que no se pudieron publicar"
+            cat Automatizacion/errores_corrida.txt
+            exit 1
+          fi
