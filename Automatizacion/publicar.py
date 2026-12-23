@@ -157,7 +157,24 @@ def publicar(meta, it):
             hecho["facebook_omitido"] = str(e)[:300]
             log(f"   Facebook omitido: {e}")
 
+def probar():
+    """Revisa la conexión con Meta sin publicar nada."""
+    m = Meta()
+    if not m.listo:
+        print("::error::Faltan los secretos META_PAGE_TOKEN e IG_USER_ID.")
+        raise SystemExit(1)
+    ig = http(f"{m.ig_host}/{GV}/{m.ig_id}?fields=username,media_count&access_token={m.tok}")
+    print(f"Instagram OK: @{ig.get('username')} ({ig.get('media_count')} publicaciones)")
+    lim = http(f"{m.ig_host}/{GV}/{m.ig_id}/content_publishing_limit?access_token={m.tok}")
+    print(f"Límite de publicación de hoy: {lim}")
+    if m.fb_ok():
+        pg = http(f"https://graph.facebook.com/{GV}/{m.page_id}?fields=name,fan_count&access_token={m.page_token}")
+        print(f"Facebook OK: {pg.get('name')}")
+
 def main():
+    import sys
+    if "--probar" in sys.argv:
+        return probar()
     sched = json.load(open(SCHED))
     from zoneinfo import ZoneInfo
     ahora = datetime.datetime.now(ZoneInfo("America/Bogota")).replace(tzinfo=None)
