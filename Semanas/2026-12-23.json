@@ -1,0 +1,85 @@
+{
+  "semana": "2026-12-23",
+  "nota": "Primera semana automática: miércoles 23 a domingo 27 de diciembre (Navidad). No se promete entrega antes del 24.",
+  "piezas": [
+    {
+      "id": "2026-12-23 feed alba", "cuando": "2026-12-23 19:00", "tipo": "imagen", "plantilla": "precio",
+      "producto": "alba", "foto": 1, "pilar": "Regalo y ocasiones", "intencion": "Conversión",
+      "subtitulo": "Cadena con corazón y pulsera de balines",
+      "caption": "¿Todavía no tienes el regalo? ALBA es el más fácil de acertar: una cadena de tejido lazo con corazón abombado y una pulsera de balines ajustable, en oro laminado 18K sobre base de plata 925.\n\nEnvío gratis y pagas al recibir. Si prefieres pagar en línea, ahorras 10%.\n\nLink en la biografía o escríbenos por WhatsApp al 322 401 7721.",
+      "hashtags": "#muzainspira #accesoriosenoro #regalosdenavidad #regalosparamujer #orolaminado18k #accesoriosmujer #accesorioscolombia"
+    },
+    {
+      "id": "2026-12-23 historia 1 alba", "cuando": "2026-12-23 11:00", "tipo": "historia", "plantilla": "historia_producto",
+      "producto": "alba", "foto": 2, "etiqueta": "EL REGALO MÁS FÁCIL", "pilar": "Regalo y ocasiones", "intencion": "Conversión"
+    },
+    {
+      "id": "2026-12-23 historia 2 amor o alba", "cuando": "2026-12-23 16:00", "tipo": "historia", "plantilla": "historia_duo",
+      "productos": ["amor", "alba"], "fotos": [1, 3], "titulo": "¿Cuál regalarías esta Navidad?", "pilar": "Regalo y ocasiones", "intencion": "Conexión"
+    },
+    {
+      "id": "2026-12-24 feed gracia", "cuando": "2026-12-24 11:00", "tipo": "imagen", "plantilla": "producto",
+      "producto": "gracia", "foto": 1, "etiqueta": "COLECCIÓN FE", "subtitulo": "Tu fe, también en Nochebuena",
+      "pilar": "Fe", "intencion": "Conexión",
+      "caption": "Feliz Nochebuena de parte de MÜZA. Hoy celebramos lo que más importa: la fe y la familia.\n\nGRACIA lleva a la Virgen de Guadalupe con detalles verdes en una cadena militar de 45 cm, y viene con tres pares de topos de balín. Todo en un solo regalo, en oro laminado 18K.\n\nCuéntanos en los comentarios: ¿con quién pasas esta noche?",
+      "hashtags": "#muzainspira #nochebuena #virgendeguadalupe #accesoriosdefe #orolaminado18k #accesoriosenoro #accesorioscolombia"
+    },
+    {
+      "id": "2026-12-24 historia 1 nochebuena", "cuando": "2026-12-24 10:00", "tipo": "historia", "plantilla": "historia_frase",
+      "producto": "luz", "foto": 1, "etiqueta": "24 de diciembre", "titulo": "Feliz Nochebuena",
+      "texto": ["Que esta noche esté llena de luz, fe y familia."], "pilar": "Fe", "intencion": "Conexión"
+    },
+    {
+      "id": "2026-12-24 historia 2 gracia", "cuando": "2026-12-24 15:00", "tipo": "historia", "plantilla": "historia_producto",
+      "producto": "gracia", "foto": 2, "pilar": "Fe", "intencion": "Conversión"
+    },
+    {
+      "id": "2026-12-25 feed cuidados", "cuando": "2026-12-25 19:00", "tipo": "imagen", "plantilla": "info",
+      "producto": "seda", "foto": 1, "etiqueta": "Guía MÜZA", "titulo": "Cuida tus accesorios en oro",
+      "texto": ["Póntelos después del perfume y la crema.", "Quítatelos para la ducha, la piscina y el mar.", "Guárdalos por separado, en su bolsita.", "Límpialos con un paño suave y seco."],
+      "pilar": "Cuidado y estilo", "intencion": "Valor",
+      "caption": "Feliz Navidad. Si hoy estrenaste accesorios, guarda esto para que te duren mucho más:\n\n1. Póntelos después del perfume y la crema.\n2. Quítatelos para la ducha, la piscina y el mar.\n3. Guárdalos por separado, cada uno en su bolsita, para que no se rayen.\n4. Límpialos con un paño suave y seco.\n\nGuárdala y compártela con quien recibió uno de regalo.",
+      "hashtags": "#muzainspira #cuidadodeaccesorios #accesoriosenoro #orolaminado18k #tipsdeestilo #accesoriosmujer #accesorioscolombia"
+    },
+    {
+      "id": "2026-12-25 historia 1 navidad", "cuando": "2026-12-25 10:00", "tipo": "historia", "plantilla": "historia_frase",
+      "producto": "jade", "foto": 1, "etiqueta": "25 de diciembre", "titulo": "Feliz Navidad",
+      "texto": ["Gracias por ser parte del comienzo de MÜZA."], "pilar": "Marca", "intencion": "Conexión"
+    },
+    {
+      "id": "2026-12-25 historia 2 sol o lira", "cuando": "2026-12-25 16:00", "tipo": "historia", "plantilla": "historia_duo",
+      "productos": ["sol", "lira"], "fotos": [1, 1], "titulo": "¿Cuáles van más contigo?", "pilar": "Cuidado y estilo", "intencion": "Conexión"
+    },
+    {
+      "id": "2026-12-26 feed como comprar", "cuando": "2026-12-26 19:00", "tipo": "imagen", "plantilla": "info",
+      "producto": "destello", "foto": 1, "etiqueta": "Comprar en MÜZA", "titulo": "Pides hoy, pagas cuando te llega",
+      "texto": ["Envío gratis.", "Pago contra entrega: pagas al recibir.", "O paga en línea y ahorra 10%."],
+      "pilar": "Confianza", "intencion": "Conversión",
+      "caption": "Así de fácil es comprar en MÜZA:\n\n1. Entra al link de la biografía y elige tu pieza.\n2. Llena tus datos de envío.\n3. Pagas cuando te llega, o pagas en línea y ahorras 10%.\n\nEl envío es gratis. ¿Tienes dudas? Escríbenos por WhatsApp al 322 401 7721 y te ayudamos.",
+      "hashtags": "#muzainspira #pagocontraentrega #enviogratis #accesoriosenoro #orolaminado18k #accesoriosmujer #accesorioscolombia"
+    },
+    {
+      "id": "2026-12-26 historia 1 confianza", "cuando": "2026-12-26 11:00", "tipo": "historia", "plantilla": "historia_frase",
+      "producto": "destello", "foto": 2, "etiqueta": "Así compras", "titulo": "Envío gratis y pagas al recibir",
+      "texto": ["O paga en línea y ahorra 10%.", "Link en la biografía."], "pilar": "Confianza", "intencion": "Conversión"
+    },
+    {
+      "id": "2026-12-26 historia 2 riviera", "cuando": "2026-12-26 16:00", "tipo": "historia", "plantilla": "historia_producto",
+      "producto": "riviera", "foto": 1, "subtitulo": "Verde esmeralda, negro o cristal", "pilar": "Producto", "intencion": "Conversión"
+    },
+    {
+      "id": "2026-12-27 feed duos", "cuando": "2026-12-27 19:00", "tipo": "imagen", "plantilla": "coleccion",
+      "producto": "lazos", "foto": 1, "coleccion": "Dúos", "pilar": "Regalo y ocasiones", "intencion": "Alcance",
+      "caption": "Una para ti y otra para tu persona. Así nace la colección Dúos.\n\nLAZOS son dos pulseras tejidas a mano en doble hilo, con balines diamantados de 6 mm y talla ajustable. ANCLA es el mismo eslabón ovalado en dos medidas, 18 cm para ella y 20 cm para él.\n\nEtiqueta a la persona con la que llevarías la tuya.",
+      "hashtags": "#muzainspira #pulserasdepareja #accesoriosdepareja #accesoriosenoro #orolaminado18k #regalosparael #accesorioscolombia"
+    },
+    {
+      "id": "2026-12-27 historia 1 orion o ancla", "cuando": "2026-12-27 11:00", "tipo": "historia", "plantilla": "historia_duo",
+      "productos": ["orion", "ancla"], "fotos": [1, 1], "titulo": "¿Cuál le regalarías a él?", "pilar": "Regalo y ocasiones", "intencion": "Conexión"
+    },
+    {
+      "id": "2026-12-27 historia 2 lazos", "cuando": "2026-12-27 16:00", "tipo": "historia", "plantilla": "historia_producto",
+      "producto": "lazos", "foto": 2, "subtitulo": "Dos pulseras · Envío gratis", "pilar": "Regalo y ocasiones", "intencion": "Conversión"
+    }
+  ]
+}
