@@ -1,1 +1,189 @@
-{"zona": "America/Bogota", "nota": "Lo llena GitHub con Sistema/preparar.py y lo actualiza el publicador. Una entrada con \"pausado\": true no se publica.", "semanas": {}, "items": []}
+{
+  "zona": "America/Bogota",
+  "nota": "Lo llena GitHub con Sistema/preparar.py y lo actualiza el publicador. Una entrada con \"pausado\": true no se publica.",
+  "semanas": {
+    "2026-12-23.json": "0be5b8e3dfb151cf21d981800270daa9b3ecdd61"
+  },
+  "items": [
+    {
+      "id": "2026-12-23 historia 1 alba",
+      "cuando": "2026-12-23 11:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-23 historia 1 alba.jpg"
+      ],
+      "caption": "",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-23 historia 2 amor o alba",
+      "cuando": "2026-12-23 16:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-23 historia 2 amor o alba.jpg"
+      ],
+      "caption": "",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-23 feed alba",
+      "cuando": "2026-12-23 19:00",
+      "tipo": "imagen",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-23 feed alba.jpg"
+      ],
+      "caption": "¿Todavía no tienes el regalo? ALBA es el más fácil de acertar: una cadena de tejido lazo con corazón abombado y una pulsera de balines ajustable, en oro laminado 18K sobre base de plata 925.\n\nEnvío gratis y pagas al recibir. Si prefieres pagar en línea, ahorras 10%.\n\nLink en la biografía o escríbenos por WhatsApp al 322 401 7721.\n\n#muzainspira #accesoriosenoro #regalosdenavidad #regalosparamujer #orolaminado18k #accesoriosmujer #accesorioscolombia",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-24 historia 1 nochebuena",
+      "cuando": "2026-12-24 10:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-24 historia 1 nochebuena.jpg"
+      ],
+      "caption": "",
+      "pilar": "Fe",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-24 feed gracia",
+      "cuando": "2026-12-24 11:00",
+      "tipo": "imagen",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-24 feed gracia.jpg"
+      ],
+      "caption": "Feliz Nochebuena de parte de MÜZA. Hoy celebramos lo que más importa: la fe y la familia.\n\nGRACIA lleva a la Virgen de Guadalupe con detalles verdes en una cadena militar de 45 cm, y viene con tres pares de topos de balín. Todo en un solo regalo, en oro laminado 18K.\n\nCuéntanos en los comentarios: ¿con quién pasas esta noche?\n\n#muzainspira #nochebuena #virgendeguadalupe #accesoriosdefe #orolaminado18k #accesoriosenoro #accesorioscolombia",
+      "pilar": "Fe",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-24 historia 2 gracia",
+      "cuando": "2026-12-24 15:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-24 historia 2 gracia.jpg"
+      ],
+      "caption": "",
+      "pilar": "Fe",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-25 historia 1 navidad",
+      "cuando": "2026-12-25 10:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-25 historia 1 navidad.jpg"
+      ],
+      "caption": "",
+      "pilar": "Marca",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-25 historia 2 sol o lira",
+      "cuando": "2026-12-25 16:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-25 historia 2 sol o lira.jpg"
+      ],
+      "caption": "",
+      "pilar": "Cuidado y estilo",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-25 feed cuidados",
+      "cuando": "2026-12-25 19:00",
+      "tipo": "imagen",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-25 feed cuidados.jpg"
+      ],
+      "caption": "Feliz Navidad. Si hoy estrenaste accesorios, guarda esto para que te duren mucho más:\n\n1. Póntelos después del perfume y la crema.\n2. Quítatelos para la ducha, la piscina y el mar.\n3. Guárdalos por separado, cada uno en su bolsita, para que no se rayen.\n4. Límpialos con un paño suave y seco.\n\nGuárdala y compártela con quien recibió uno de regalo.\n\n#muzainspira #cuidadodeaccesorios #accesoriosenoro #orolaminado18k #tipsdeestilo #accesoriosmujer #accesorioscolombia",
+      "pilar": "Cuidado y estilo",
+      "intencion": "Valor",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-26 historia 1 confianza",
+      "cuando": "2026-12-26 11:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-26 historia 1 confianza.jpg"
+      ],
+      "caption": "",
+      "pilar": "Confianza",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-26 historia 2 riviera",
+      "cuando": "2026-12-26 16:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-26 historia 2 riviera.jpg"
+      ],
+      "caption": "",
+      "pilar": "Producto",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-26 feed como comprar",
+      "cuando": "2026-12-26 19:00",
+      "tipo": "imagen",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-26 feed como comprar.jpg"
+      ],
+      "caption": "Así de fácil es comprar en MÜZA:\n\n1. Entra al link de la biografía y elige tu pieza.\n2. Llena tus datos de envío.\n3. Pagas cuando te llega, o pagas en línea y ahorras 10%.\n\nEl envío es gratis. ¿Tienes dudas? Escríbenos por WhatsApp al 322 401 7721 y te ayudamos.\n\n#muzainspira #pagocontraentrega #enviogratis #accesoriosenoro #orolaminado18k #accesoriosmujer #accesorioscolombia",
+      "pilar": "Confianza",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-27 historia 1 orion o ancla",
+      "cuando": "2026-12-27 11:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-27 historia 1 orion o ancla.jpg"
+      ],
+      "caption": "",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Conexión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-27 historia 2 lazos",
+      "cuando": "2026-12-27 16:00",
+      "tipo": "historia",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-27 historia 2 lazos.jpg"
+      ],
+      "caption": "",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Conversión",
+      "publicado": false
+    },
+    {
+      "id": "2026-12-27 feed duos",
+      "cuando": "2026-12-27 19:00",
+      "tipo": "imagen",
+      "archivos": [
+        "Piezas/2026-12-23/2026-12-27 feed duos.jpg"
+      ],
+      "caption": "Una para ti y otra para tu persona. Así nace la colección Dúos.\n\nLAZOS son dos pulseras tejidas a mano en doble hilo, con balines diamantados de 6 mm y talla ajustable. ANCLA es el mismo eslabón ovalado en dos medidas, 18 cm para ella y 20 cm para él.\n\nEtiqueta a la persona con la que llevarías la tuya.\n\n#muzainspira #pulserasdepareja #accesoriosdepareja #accesoriosenoro #orolaminado18k #regalosparael #accesorioscolombia",
+      "pilar": "Regalo y ocasiones",
+      "intencion": "Alcance",
+      "publicado": false
+    }
+  ]
+}
