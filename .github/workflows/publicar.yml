@@ -8,6 +8,11 @@ on:
       - 'Semanas/**'
       - 'Sistema/catalogo.json'
   workflow_dispatch:
+    inputs:
+      probar:
+        description: 'Solo probar la conexión con Meta (no publica)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -52,7 +57,12 @@ jobs:
           git -c rebase.autoStash=true pull --rebase origin main || true
           git push
 
+      - name: Probar la conexión con Meta
+        if: ${{ inputs.probar }}
+        run: python Automatizacion/publicar.py --probar
+
       - name: Publicar lo que ya llegó a su hora
+        if: ${{ !inputs.probar }}
         run: python Automatizacion/publicar.py
 
       - name: Guardar el estado
