@@ -2,7 +2,7 @@
   "zona": "America/Bogota",
   "nota": "Lo llena GitHub con Sistema/preparar.py y lo actualiza el publicador. Una entrada con \"pausado\": true no se publica.",
   "semanas": {
-    "2026-12-23.json": "0be5b8e3dfb151cf21d981800270daa9b3ecdd61"
+    "2026-12-23.json": "de9cc49843523c9e5681fdf053c8bce5411b52a0"
   },
   "items": [
     {
@@ -176,11 +176,14 @@
     {
       "id": "2026-12-27 feed duos",
       "cuando": "2026-12-27 19:00",
-      "tipo": "imagen",
+      "tipo": "carrusel",
       "archivos": [
-        "Piezas/2026-12-23/2026-12-27 feed duos.jpg"
+        "Piezas/2026-12-23/2026-12-27 feed duos 1.jpg",
+        "Piezas/2026-12-23/2026-12-27 feed duos 2.jpg",
+        "Piezas/2026-12-23/2026-12-27 feed duos 3.jpg",
+        "Piezas/2026-12-23/2026-12-27 feed duos 4.jpg"
       ],
-      "caption": "Una para ti y otra para tu persona. Así nace la colección Dúos.\n\nLAZOS son dos pulseras tejidas a mano en doble hilo, con balines diamantados de 6 mm y talla ajustable. ANCLA es el mismo eslabón ovalado en dos medidas, 18 cm para ella y 20 cm para él.\n\nEtiqueta a la persona con la que llevarías la tuya.\n\n#muzainspira #pulserasdepareja #accesoriosdepareja #accesoriosenoro #orolaminado18k #regalosparael #accesorioscolombia",
+      "caption": "Una para ti y otra para tu persona. Así nace la colección Dúos.\n\nLAZOS son dos pulseras tejidas a mano en doble hilo, con balines diamantados de 6 mm y talla ajustable. ANCLA es el mismo eslabón ovalado en dos medidas, 18 cm para ella y 20 cm para él.\n\nDesliza para ver las dos parejas y etiqueta a la persona con la que llevarías la tuya.\n\n#muzainspira #pulserasdepareja #accesoriosdepareja #accesoriosenoro #orolaminado18k #regalosparael #accesorioscolombia",
       "pilar": "Regalo y ocasiones",
       "intencion": "Alcance",
       "publicado": false
