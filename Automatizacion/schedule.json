@@ -34,7 +34,12 @@
       "caption": "",
       "pilar": "Regalo y ocasiones",
       "intencion": "Conexión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18513333865099811",
+        "facebook": "1508525134582500"
+      },
+      "publicado_en": "2026-12-23 18:43"
     },
     {
       "id": "2026-12-23 feed alba",
