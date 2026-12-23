@@ -58,6 +58,7 @@ jobs:
       - name: Guardar el estado
         if: always()
         run: |
+          touch Automatizacion/publicaciones.log
           git add Automatizacion/schedule.json Automatizacion/publicaciones.log
           git commit -m "auto: estado de publicaciones" || { echo "sin cambios"; exit 0; }
           git -c rebase.autoStash=true pull --rebase origin main || true
