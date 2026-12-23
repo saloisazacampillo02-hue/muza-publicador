@@ -3,14 +3,17 @@
 Conectar MÜZA con Meta (lo corre Salo una sola vez; Claude nunca ve el token).
 
 1. Abre https://developers.facebook.com/tools/explorer
-2. Arriba a la derecha, en "Aplicación de Meta", elige la app de S&S (S&S Solutions Publisher).
+2. Arriba a la derecha, en "Aplicación de Meta", elige "MÜZA Publicador".
 3. En "Usuario o página" deja "Token del usuario" y agrega estos permisos:
    pages_show_list, pages_read_engagement, pages_manage_posts,
    instagram_basic, instagram_content_publish, business_management
 4. Clic en "Generate Access Token", acepta y marca la página MÜZA y la cuenta @muzainspira.
 5. Copia el token que aparece y corre en la Terminal:
        python3 "/Users/salo/Documents/CLAUDE_FACTORY/MÜZA/Publicador/Herramientas/conectar-meta.py"
-6. Pega el token (no se ve en pantalla) y dale Enter.
+6. Te pide dos cosas (no se ven en pantalla):
+   - la clave secreta de la app: developers.facebook.com > MÜZA Publicador >
+     Configuración de la app > Básica > Clave secreta de la app > Mostrar;
+   - el token del paso 5.
 
 El script lo convierte en un token de página que NO vence, comprueba que puede publicar
 en @muzainspira y lo deja copiado en el portapapeles para pegarlo en GitHub como
@@ -22,23 +25,13 @@ from pathlib import Path
 GV = "v21.0"
 PAGE_ID = "1015381351647679"
 IG_ID = "17841469294849194"
-CANDIDATOS = [
-    Path("/Users/salo/Documents/S&S/Herramientas/meta.env"),
-    Path("/Users/salo/Documents/S&S/Automatizacion/meta.env"),
-    Path("/Users/salo/Documents/S&S/Nube/Automatizacion/meta.env"),
-]
+APP_ID = "1512590350296027"  # MÜZA Publicador (portafolio MÜZA)
 
 def leer_app():
-    for p in CANDIDATOS:
-        if p.exists():
-            d = {}
-            for linea in p.read_text().splitlines():
-                if "=" in linea and not linea.strip().startswith("#"):
-                    k, v = linea.split("=", 1)
-                    d[k.strip()] = v.strip()
-            if d.get("META_APP_ID") and d.get("META_APP_SECRET"):
-                return d["META_APP_ID"], d["META_APP_SECRET"]
-    sys.exit("No encontré META_APP_ID y META_APP_SECRET de la app de S&S en meta.env.")
+    secreto = getpass.getpass("Pega la clave secreta de la app MÜZA Publicador (no se verá) y dale Enter: ").strip()
+    if not secreto:
+        sys.exit("No pegaste la clave secreta.")
+    return APP_ID, secreto
 
 def get(url):
     try:
