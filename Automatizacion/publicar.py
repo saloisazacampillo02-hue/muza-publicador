@@ -167,6 +167,11 @@ def probar():
     print(f"Instagram OK: @{ig.get('username')} ({ig.get('media_count')} publicaciones)")
     lim = http(f"{m.ig_host}/{GV}/{m.ig_id}/content_publishing_limit?access_token={m.tok}")
     print(f"Límite de publicación de hoy: {lim}")
+    yo = http(f"https://graph.facebook.com/{GV}/me?fields=id,name&access_token={m.page_token}")
+    if yo.get("id") != m.page_id:
+        print(f"::error::META_PAGE_TOKEN no es el token de la página MÜZA (es de: {yo.get('name')}). Vuelve a correr conectar-meta.py y pega lo que deja copiado.")
+        raise SystemExit(1)
+    print("Token de página MÜZA OK")
     if m.fb_ok():
         pg = http(f"https://graph.facebook.com/{GV}/{m.page_id}?fields=name,fan_count&access_token={m.page_token}")
         print(f"Facebook OK: {pg.get('name')}")
