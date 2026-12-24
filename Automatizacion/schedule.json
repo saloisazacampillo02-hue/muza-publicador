@@ -102,7 +102,12 @@
       "caption": "",
       "pilar": "Fe",
       "intencion": "Conversión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18116167472250850",
+        "facebook": "1976837543687125"
+      },
+      "publicado_en": "2026-12-24 17:12"
     },
     {
       "id": "2026-12-25 historia 1 navidad",
