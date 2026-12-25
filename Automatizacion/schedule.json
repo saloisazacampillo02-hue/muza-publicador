@@ -119,7 +119,12 @@
       "caption": "",
       "pilar": "Marca",
       "intencion": "Conexión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18126567196957531",
+        "facebook": "1201266235774463"
+      },
+      "publicado_en": "2026-12-25 11:51"
     },
     {
       "id": "2026-12-25 historia 2 sol o lira",
