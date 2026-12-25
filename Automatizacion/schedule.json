@@ -136,7 +136,12 @@
       "caption": "",
       "pilar": "Cuidado y estilo",
       "intencion": "Conexión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "17896524675456955",
+        "facebook": "2237864557083622"
+      },
+      "publicado_en": "2026-12-25 16:48"
     },
     {
       "id": "2026-12-25 feed cuidados",
