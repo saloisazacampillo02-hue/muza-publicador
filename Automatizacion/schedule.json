@@ -170,7 +170,12 @@
       "caption": "",
       "pilar": "Confianza",
       "intencion": "Conversión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "17891555409628194",
+        "facebook": "1157841317058603"
+      },
+      "publicado_en": "2026-12-26 14:32"
     },
     {
       "id": "2026-12-26 historia 2 riviera",
