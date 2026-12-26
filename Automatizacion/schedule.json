@@ -187,7 +187,12 @@
       "caption": "",
       "pilar": "Producto",
       "intencion": "Conversión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18123462290006675",
+        "facebook": "1068503876303631"
+      },
+      "publicado_en": "2026-12-26 18:00"
     },
     {
       "id": "2026-12-26 feed como comprar",
