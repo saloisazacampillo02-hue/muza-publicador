@@ -221,7 +221,12 @@
       "caption": "",
       "pilar": "Regalo y ocasiones",
       "intencion": "Conexión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18138334498800853",
+        "facebook": "1719786862905686"
+      },
+      "publicado_en": "2026-12-27 11:29"
     },
     {
       "id": "2026-12-27 historia 2 lazos",
