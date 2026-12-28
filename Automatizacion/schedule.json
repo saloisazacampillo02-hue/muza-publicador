@@ -238,7 +238,12 @@
       "caption": "",
       "pilar": "Regalo y ocasiones",
       "intencion": "Conversión",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18359654926284372",
+        "facebook": "1910840313241142"
+      },
+      "publicado_en": "2026-12-27 19:34"
     },
     {
       "id": "2026-12-27 feed duos",
@@ -253,7 +258,12 @@
       "caption": "Una para ti y otra para tu persona. Así nace la colección Dúos.\n\nLAZOS son dos pulseras tejidas a mano en doble hilo, con balines diamantados de 6 mm y talla ajustable. ANCLA es el mismo eslabón ovalado en dos medidas, 18 cm para ella y 20 cm para él.\n\nDesliza para ver las dos parejas y etiqueta a la persona con la que llevarías la tuya.\n\n#muzainspira #pulserasdepareja #accesoriosdepareja #accesoriosenoro #orolaminado18k #regalosparael #accesorioscolombia",
       "pilar": "Regalo y ocasiones",
       "intencion": "Alcance",
-      "publicado": false
+      "publicado": true,
+      "hecho": {
+        "instagram": "18151493998593516",
+        "facebook": "1015381351647679_122162260983204595"
+      },
+      "publicado_en": "2026-12-27 19:34"
     }
   ]
 }
